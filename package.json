@@ -1,0 +1,17 @@
+{
+  "name": "viraaj-room",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node dev/server.mjs",
+    "build": "node dev/build.mjs",
+    "check": "node dev/check.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "3.0.0"
+  }
+}

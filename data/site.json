@@ -1,0 +1,196 @@
+{
+  "settings": {
+    "displayName": "Viraaj Deshmukh",
+    "nickname": "Viraaj",
+    "role": "AI Engineer · Agentic AI · Advanced RAG",
+    "location": "Bengaluru, Karnataka, India",
+    "about": "I’m Viraaj, an AI engineer in Bengaluru. I build agents that investigate incidents, search documents and analyse data. I’m especially interested in what happens when a model gets something wrong. How can it check its sources, recover from a failed tool call or ask a person for help?",
+    "contactEmail": "",
+    "linkedin": "https://www.linkedin.com/in/virajdeshmukh1/",
+    "github": "https://github.com/deshmukh-viraj",
+    "spotifyPlaylist": "https://open.spotify.com/playlist/6rmbRweMbmm9Ne6DOQiwm6",
+    "featured": "sre-incidents"
+  },
+  "projects": [
+    {
+      "id": "sre-incidents",
+      "title": "Incident Response Agents",
+      "category": "AI agents",
+      "year": "2026",
+      "description": "Separate agents detect an incident, investigate the likely cause and propose a response. The workflow includes escalation and communication steps, so a human can follow the investigation.",
+      "cover": "/data/covers/sre-incidents.svg",
+      "url": "https://github.com/deshmukh-viraj/sre-incidents",
+      "type": "page",
+      "visible": true,
+      "tools": "Python · Runbooks · Evaluation",
+      "question": "How do you decide whether to intervene when a service slows down?",
+      "steps": [
+        "Detect a signal",
+        "Check a runbook",
+        "Respond or escalate"
+      ]
+    },
+    {
+      "id": "corrective-rag",
+      "title": "Self-Correcting Legal RAG",
+      "category": "Retrieval",
+      "year": "2025",
+      "description": "Upload a document and ask a question. A LangGraph loop checks the draft against the retrieved clauses, looks for missing evidence and records revisions alongside citations.",
+      "cover": "/data/covers/corrective-rag.svg",
+      "url": "https://github.com/deshmukh-viraj/corrective_RAG",
+      "type": "page",
+      "visible": true,
+      "tools": "LangGraph · LangChain · Groq · Gradio",
+      "question": "Which clause supports an answer, and what happens if the evidence is weak?",
+      "steps": [
+        "Find clauses",
+        "Check the draft",
+        "Cite the source"
+      ]
+    },
+    {
+      "id": "analyzer-gpt-with-autogen",
+      "title": "Analyzer GPT",
+      "category": "AI agents",
+      "year": "2025",
+      "description": "An analysis agent writes Python for the question. A separate execution step runs that code in Docker and passes the results back to the analysis workflow.",
+      "cover": "/data/covers/analyzer-gpt-with-autogen.svg",
+      "url": "https://github.com/deshmukh-viraj/Analyzer_GPT_with_AutoGen",
+      "type": "page",
+      "visible": true,
+      "tools": "AutoGen · Python · Streamlit · Docker",
+      "question": "What would it take to explore a CSV by asking questions in plain English?",
+      "steps": [
+        "Ask about a CSV",
+        "Generate Python",
+        "Inspect the result"
+      ]
+    },
+    {
+      "id": "ai-powered-meeting-extractor",
+      "title": "Meeting Extractor",
+      "category": "Language & speech",
+      "year": "2025",
+      "description": "Whisper transcribes the audio. Language rules identify participants, decisions and next steps, then assemble a follow-up email for review.",
+      "cover": "/data/covers/ai-powered-meeting-extractor.svg",
+      "url": "https://github.com/deshmukh-viraj/AI-Powered-Meeting-Extractor",
+      "type": "page",
+      "visible": true,
+      "tools": "Whisper · Python · NLP",
+      "question": "Which decisions and action items were buried in the recording?",
+      "steps": [
+        "Transcribe audio",
+        "Find decisions",
+        "Draft a follow-up"
+      ]
+    },
+    {
+      "id": "financial-risk-assessment-api",
+      "title": "Financial Risk API",
+      "category": "AI agents",
+      "year": "2025",
+      "description": "This project combines specialist agents, document retrieval and an API. A central orchestrator coordinates the assessment, with separate modules for metrics, tests and tool access.",
+      "cover": "/data/covers/financial-risk-assessment-api.svg",
+      "url": "https://github.com/deshmukh-viraj/financial-risk-assessment-api",
+      "type": "page",
+      "visible": true,
+      "tools": "FastAPI · Python · MCP",
+      "question": "How can a risk assessment be inspected one step at a time?",
+      "steps": [
+        "Receive a request",
+        "Coordinate agents",
+        "Return an assessment"
+      ]
+    },
+    {
+      "id": "research-assistant-with-autogen",
+      "title": "Research Assistant",
+      "category": "Retrieval",
+      "year": "2025",
+      "description": "Enter a topic in Streamlit. The assistant uses the scholarly library to find papers on Google Scholar and builds a shortlist of five for further reading.",
+      "cover": "/data/covers/research-assistant-with-autogen.svg",
+      "url": "https://github.com/deshmukh-viraj/Research_Assistant_With_Autogen",
+      "type": "page",
+      "visible": true,
+      "tools": "Python · Streamlit · scholarly",
+      "question": "Where should a literature search begin?",
+      "steps": [
+        "Enter a topic",
+        "Search papers",
+        "Review five results"
+      ]
+    },
+    {
+      "id": "sentiment-based-pr",
+      "title": "Product Recommendations",
+      "category": "Language & speech",
+      "year": "2026",
+      "description": "Collaborative filtering finds candidate products. The system also considers the sentiment of written reviews. A Flask app exposes both recommendation and review analysis tools.",
+      "cover": "/data/covers/sentiment-based-pr.svg",
+      "url": "https://github.com/deshmukh-viraj/sentiment-based-PR",
+      "type": "page",
+      "visible": true,
+      "tools": "Python · Flask · Collaborative filtering",
+      "question": "Can reviews help narrow down the items a customer might like?",
+      "steps": [
+        "Find similar users",
+        "Score reviews",
+        "Rank products"
+      ]
+    },
+    {
+      "id": "aml",
+      "title": "AML Model Lab",
+      "category": "Machine learning",
+      "year": "2026",
+      "description": "This lab explores anti-money laundering models. It separates feature engineering, class balancing and model comparisons, with tools for translating model explanations into readable summaries.",
+      "cover": "/data/covers/aml.svg",
+      "url": "https://github.com/deshmukh-viraj/AML",
+      "type": "page",
+      "visible": true,
+      "tools": "Python · FastAPI · SHAP",
+      "question": "How do different models handle a small number of flagged transactions?",
+      "steps": [
+        "Build features",
+        "Compare models",
+        "Explain predictions"
+      ]
+    },
+    {
+      "id": "esg",
+      "title": "ESG & Financial Performance",
+      "category": "Machine learning",
+      "year": "2025",
+      "description": "The notebooks compare a baseline with more advanced models and explore CatBoost tuning. The project separates data preparation, feature engineering and model building.",
+      "cover": "/data/covers/esg.svg",
+      "url": "https://github.com/deshmukh-viraj/ESG",
+      "type": "page",
+      "visible": true,
+      "tools": "Python · CatBoost · Jupyter",
+      "question": "How do sustainability scores relate to financial performance?",
+      "steps": [
+        "Prepare the data",
+        "Fit a baseline",
+        "Tune CatBoost"
+      ]
+    },
+    {
+      "id": "regulatory-chatbot",
+      "title": "Regulatory Chatbot",
+      "category": "Retrieval",
+      "year": "2025",
+      "description": "A question-answering project for financial regulations. It retrieves relevant material from sources such as Basel III, Dodd-Frank and SEC rules before composing a response.",
+      "cover": "/data/covers/regulatory-chatbot.svg",
+      "url": "https://github.com/deshmukh-viraj/regulatory-chatbot",
+      "type": "page",
+      "visible": true,
+      "tools": "Python · Document retrieval",
+      "question": "How can a reader find the relevant parts of a lengthy regulation?",
+      "steps": [
+        "Ask a question",
+        "Retrieve guidance",
+        "Compose an answer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.env*
+node_modules
+dev
+*.md
+.claude
+.openai
+dist
+docs
+.git
+*.cmd

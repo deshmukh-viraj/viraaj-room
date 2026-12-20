@@ -1,0 +1,8 @@
+.app-github header{background:linear-gradient(#3159aa,#6088da);padding:14px 20px;color:white}
+.app-github h1{font:bold 21px Tahoma,sans-serif;margin:0 0 4px}
+.app-github p{margin:4px 0 0;font:12px/1.4 Tahoma,sans-serif}
+.app-github .gh-files{flex:1;min-height:0;overflow:auto;background:white}
+.app-github .gh-files a{display:flex;gap:15px;align-items:center;padding:9px 15px;overflow-wrap:anywhere;font:13px Tahoma,sans-serif;color:#154391;text-decoration:none;border-bottom:1px solid #e4e9f2}
+.app-github .gh-files p{color:#353d50}
+.app-github .gh-files a:hover,.app-github .gh-files a:focus-visible{background:#e4efff;text-decoration:underline}
+.app-github .gh-files a>div{min-width:0}

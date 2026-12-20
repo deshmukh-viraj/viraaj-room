@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viraaj Deshmukh · AI Engineering</title>
+<meta name="description" content="A selection of AI agents, retrieval systems and machine learning projects by Viraaj Deshmukh.">
+<style>@font-face{font-family:Unbounded;src:url(/portfolio/vendor/unbounded.ttf);font-weight:200 900;font-display:swap}@font-face{font-family:Manrope;src:url(/portfolio/vendor/manrope.ttf);font-weight:200 800;font-display:swap}</style>
+<link rel="stylesheet" href="/portfolio/scrollcraft.css">
+<link rel="stylesheet" href="/portfolio/vendor/driver.css">
+<link rel="stylesheet" href="/portfolio/style.css">
+</head>
+<body>
+
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top" data-jump>Viraaj</a>
+  <nav aria-label="Main">
+    <a href="#start" data-jump>Start here</a>
+    <a href="#index" data-jump>All work</a>
+    <a href="#contact" data-jump>Contact</a>
+  </nav>
+  <a class="btn solid small" data-mail>LinkedIn</a>
+</header>
+
+<canvas id="fly" aria-hidden="true"></canvas>
+
+<main id="top">
+
+  <section class="hero">
+    <h1>Viraaj</h1>
+    <div class="hero-foot">
+      <p>Viraaj Deshmukh. I build AI agents, retrieval systems and machine learning tools in Bengaluru, India.</p>
+      <div class="actions">
+        <a class="btn solid" href="#start" data-jump>See the work</a>
+        <a class="btn" data-mail>LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tape" aria-label="What I do">
+    <div class="marquee words" data-marquee="80" aria-hidden="true">
+      <ul class="track"><li>AI agents</li><li>Retrieval</li><li>Machine learning</li><li>APIs</li><li>Python</li><li>Evaluation</li></ul>
+    </div>
+    <div class="marquee film" data-marquee="-45"><ul class="track" id="film"></ul></div>
+    <p class="film-hint">Drag or swipe through the projects.</p>
+  </section>
+
+  <section data-sc-act="pin" data-sc-span="2.6" data-act="why">
+    <div data-sc-stage class="why">
+      <p data-words>An agent gets an alert about a slow payment service. What should it check first? When should it stop and call an engineer? Those are the decisions I like to build into AI systems.</p>
+    </div>
+  </section>
+
+  <section data-sc-act="pin" data-sc-span="3.6" data-act="punch">
+    <div data-sc-stage class="punch">
+      <h2 aria-label="From data to decisions"><span>From</span><span>data</span><span>to</span><span>decisions</span></h2>
+    </div>
+  </section>
+
+  <section id="start" data-sc-act="pan" data-sc-span="5">
+    <div data-sc-stage class="start">
+      <div class="rail" data-sc-pan="0" id="rail">
+        <div class="rail-intro">
+          <h2>Start here</h2>
+          <p>The pieces I'd show first. Click any one to open it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wall" aria-label="Engineering projects">
+    <div class="cols" id="wall"></div>
+    <h2>Built in<br>Python</h2>
+  </section>
+
+  <section id="index" class="index">
+    <h2>All the work</h2>
+    <p class="index-lede">Open a row. Everything is in here.</p>
+    <ul id="rows"></ul>
+    <img class="peek" alt="" aria-hidden="true">
+  </section>
+
+  <section class="numbers" id="numbers">
+    <div><strong data-sc-count="0 10">10</strong><p>Selected projects</p></div>
+  </section>
+
+  <section id="contact" class="close">
+    <div class="close-copy">
+      <h2>Let’s<br>talk</h2>
+      <a class="btn solid" data-mail>LinkedIn</a>
+      <ul class="links">
+        <li><a href="/desktop.html?open=about">About me</a></li>
+        <li><a href="https://github.com/deshmukh-viraj" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="/room" target="_blank" rel="noopener">3D portfolio</a></li>
+      </ul>
+    </div>
+    <div class="marquee words outline" data-marquee="120" aria-hidden="true">
+      <ul class="track"><li>Say hello</li><li>Say hello</li><li>Say hello</li></ul>
+    </div>
+    <footer><span>Viraaj Deshmukh · Bengaluru, India</span><a href="#top" data-jump>Back to top</a></footer>
+  </section>
+
+  <div class="seam" aria-hidden="true" inert></div>
+</main>
+
+<dialog class="viewer" aria-labelledby="v-title">
+  <div class="v-bar">
+    <div><h2 id="v-title"></h2><p id="v-via"></p></div>
+    <button type="button" class="btn small" data-close>Close</button>
+  </div>
+  <div class="v-stage"></div>
+  <p id="v-line"></p>
+  <div class="v-foot">
+    <button type="button" class="btn small" data-step="-1">Previous</button>
+    <a class="btn small" id="v-link" target="_blank" rel="noopener">View on GitHub</a>
+    <button type="button" class="btn small solid" data-step="1">Next</button>
+  </div>
+</dialog>
+
+<script src="/portfolio/scrollcraft.js"></script>
+<script type="module" src="/portfolio/page.js"></script>
+<script src="/portfolio/vendor/driver.js"></script>
+<script src="/portfolio/guide.js"></script>
+</body>
+</html>
