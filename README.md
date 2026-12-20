@@ -59,8 +59,4 @@ The radio uses the Spotify playlist in the settings and the track metadata in `d
 
 </details>
 
-## Credits
 
-This portfolio adapts [Kshitiz “Kayzee” Mittal’s original room](https://github.com/lefotugrapher/kayzee-xp/tree/825d654451058f208b22ead45958af238af3268f). The design, rendered room, camera films, poster art, voxel desktop, games, sounds and music selection come from that project. The scrolling view adapts [his one-page portfolio](https://kayzee-work.vercel.app/). The source repository did not specify a reuse license.
-
-The profile, project descriptions, artwork and GitHub viewer are specific to this version. Three.js, Driver.js and the bundled fonts retain their license notices in the vendor directories.
